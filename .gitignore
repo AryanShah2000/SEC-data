@@ -27,11 +27,15 @@ wheels/
 .ipynb_checkpoints
 
 # Data files
-Extracted/
 Zips/
-*.xlsx
 *.xls
 *.csv
+
+# Allow the output file for Streamlit deployment
+!sec_metrics_output.xlsx
+
+# But ignore the extracted TSV files (too large for git)
+Extracted/
 
 # IDE
 .vscode/
